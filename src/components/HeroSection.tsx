@@ -72,19 +72,20 @@ const HeroSection: React.FC = () => {
   };
 
   return (
-    <section id="home" className="relative h-screen flex items-center justify-center overflow-hidden">
+    <section id="home" className="relative h-screen flex items-center justify-center overflow-hidden w-full">
       {/* Background Images */}
       {slides.map((slide, index) => (
         <div
           key={slide.id}
-          className={`absolute inset-0 transition-opacity duration-1000 ${
+          className={`absolute inset-0 w-full h-full transition-opacity duration-1000 ${
             index === currentSlide ? 'opacity-100' : 'opacity-0'
           }`}
         >
           <img
             src={slide.image}
             alt={slide.title}
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover min-w-full"
+            style={{ minWidth: '100vw', width: '100vw' }}
           />
           <div className="absolute inset-0 bg-gradient-to-r from-charcoal-900/60 via-charcoal-900/40 to-transparent"></div>
         </div>

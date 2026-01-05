@@ -11,9 +11,9 @@ import Footer from './components/Footer';
 
 const App: React.FC = () => {
   return (
-    <div className="min-h-screen bg-soft-white">
+    <div className="min-h-screen bg-soft-white w-full overflow-x-hidden">
       <Header />
-      <main>
+      <main className="w-full">
         <HeroSection />
         <FeaturedCategories />
         <CuratedSpaces />
