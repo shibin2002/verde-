@@ -6,15 +6,46 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
   }
   
   body {
     font-family: 'Inter', system-ui, sans-serif;
     line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    width: 100%;
+    min-width: 100%;
+  }
+  
+  #root {
+    width: 100%;
+    min-width: 100%;
+    overflow-x: hidden;
   }
   
   h1, h2, h3, h4, h5, h6 {
     font-family: 'Poppins', system-ui, sans-serif;
+  }
+  
+  /* Ensure all images fill container properly on mobile */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  /* Fix for mobile viewport issues */
+  @media (max-width: 640px) {
+    html, body {
+      width: 100vw;
+      overflow-x: hidden;
+    }
+    
+    #root {
+      width: 100vw;
+      overflow-x: hidden;
+    }
   }
 }
 
