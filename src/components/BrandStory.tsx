@@ -4,13 +4,6 @@ import { Play } from 'lucide-react';
 const BrandStory: React.FC = () => {
   const [isVideoPlaying, setIsVideoPlaying] = useState<boolean>(false);
 
-  const features: string[] = [
-    'Premium materials built to last',
-    'Finishes inspired by natural landscapes',
-    'Curated selection for homes and boutique projects',
-    'Designs focused on harmony, balance & simplicity'
-  ];
-
   return (
     <section 
       className="section-padding bg-charcoal-900 text-soft-white relative"

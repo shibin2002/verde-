@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone, Mail, MapPin, QrCode, Twitter, Instagram, Linkedin, Facebook, Youtube } from 'lucide-react';
+import { Phone, Mail, MapPin, Twitter, Instagram, Linkedin, Facebook, Youtube } from 'lucide-react';
 
 interface FooterLink {
   name: string;
